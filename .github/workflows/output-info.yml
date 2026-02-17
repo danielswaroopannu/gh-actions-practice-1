@@ -1,8 +1,10 @@
 name: Output information
+
 on: issues
+
 jobs:
-    info:
-        runs-on: windows-latest
-        steps:
-            - name: Output Github context
-              run: echo '${{toJSON(github)}}'
+  info:
+    runs-on: windows-latest
+    steps:
+      - name: Output Github context
+        run: echo '${{ toJSON(github) }}'
